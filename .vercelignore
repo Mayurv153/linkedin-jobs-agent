@@ -1,0 +1,18 @@
+# Local test files
+test_local.py
+set_env.py
+
+# Local site-packages (Vercel installs from requirements.txt)
+lib/site-packages/
+Scripts/
+
+# Cache & env
+__pycache__/
+.env
+seen_jobs.json
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

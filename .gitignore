@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+
+# Seen jobs cache (local)
+seen_jobs.json
+
+# Vendored site-packages (Vercel installs from requirements.txt)
+lib/site-packages/
+
+# Scripts / venv
+Scripts/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Vercel
+.vercel
